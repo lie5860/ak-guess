@@ -7598,5 +7598,56 @@
             "乌萨斯"
         ],
         "painter": "熊太"
+    },
+    {
+        "className": [
+            "医疗",
+            "咒愈师"
+        ],
+        "name": "初旬",
+        "en": "Renature",
+        "race": [
+            "萨卡兹"
+        ],
+        "rarity": 4,
+        "key": "char_4241_renatu",
+        "team": [
+            "维多利亚"
+        ],
+        "painter": "树豚"
+    },
+    {
+        "className": [
+            "狙击",
+            "阵地射手"
+        ],
+        "name": "罗兰",
+        "en": "Roland",
+        "race": [
+            "卡特斯"
+        ],
+        "rarity": 4,
+        "key": "char_4240_roland",
+        "team": [
+            "维多利亚"
+        ],
+        "painter": "下野宏铭"
+    },
+    {
+        "className": [
+            "术师",
+            "塑灵术师"
+        ],
+        "name": "莫菲丝",
+        "en": "Morpheus",
+        "race": [
+            "佩洛"
+        ],
+        "rarity": 5,
+        "key": "char_4152_morphs",
+        "team": [
+            "维多利亚"
+        ],
+        "painter": "STAR影法师"
     }
 ]
